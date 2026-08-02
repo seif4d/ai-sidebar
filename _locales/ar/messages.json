@@ -1,0 +1,188 @@
+
+{
+   "aiNinjaName": {
+      "description": "Ninja name of the extension",
+      "message": "الشريط الجانبي لنينجا الذكاء الاصطناعي"
+   },
+   "aiNinjaDescription": {
+      "description": "Ninja description of the extension",
+      "message": "أطلق العنان لقوة الذكاء الاصطناعي مع وصول النينجا الخفي والسريع! 🥷🔥 أدوات AI متعددة في متناول يدك."
+   },
+   "rateUsNinja": {
+      "description": "Rate us button text with ninja theme",
+      "message": "قيّم تدريبي"
+   },
+   "donateNinja": {
+      "description": "Donate button text with ninja theme",
+      "message": "ادعم الدوجو"
+   },
+   "helpNinja": {
+      "description": "Help button text with ninja theme",
+      "message": "مخطوطة المساعدة"
+   },
+   "openInNewTabNinja": {
+      "description": "Open in new tab tooltip text",
+      "message": "ابدأ مهمة جديدة (فتح في تبويب جديد)"
+   },
+   "loadingNinja": {
+      "description": "Loading message text with ninja theme",
+      "message": "جارٍ استدعاء الحليف..."
+   },
+   "loadingErrorNinja": {
+      "description": "Loading error message with ninja theme",
+      "message": "فشل استدعاء الحليف. ربما هناك عائق خفي؟"
+   },
+   "loadingTimeoutNinja": {
+      "description": "Loading timeout message with ninja theme",
+      "message": "استغرق استدعاء الحليف وقتاً أطول من اللازم. ربما هو مشغول في مهمة أخرى."
+   },
+   "serviceNotFoundNinja": {
+      "description": "Service not found error message with ninja theme",
+      "message": "هذا الحليف غير موجود في قائمتي. يرجى إعادة تحميل المخطوطة."
+   },
+   "refreshNinja": {
+      "description": "Refresh frame button tooltip",
+      "message": "إعادة استدعاء الحليف (تحديث)"
+   },
+   "summarizePageNinja": {
+      "description": "Summarize page button tooltip",
+      "message": "استكشاف الصفحة الحالية وتلخيصها"
+   },
+   "promptLibraryNinja": {
+      "description": "Prompt library button tooltip",
+      "message": "مخطوطة التعاويذ والأوامر الجاهزة"
+   },
+   "copiedToClipboardNinja": {
+      "description": "Toast message when prompt is copied",
+      "message": "تم إعداد التعويذة بنجاح في الحافظة! ⚡"
+   },
+   "loginAlertNinja": {
+      "description": "Button text to login in normal tab",
+      "message": "افتح معقل الحليف لتسجيل الدخول 🔑"
+   },
+   "retryNinja": {
+      "description": "Retry loading button",
+      "message": "إعادة الاستدعاء 🔄"
+   },
+
+   "helpNinjaTitle": {
+      "description": "Help page title with ninja theme",
+      "message": "مخطوطة أسرار الشريط الجانبي"
+   },
+   "pinExtensionNinjaTitle": {
+      "description": "Pin extension section title with ninja theme",
+      "message": "ثبّت ختم النينجا!"
+   },
+   "pinExtensionNinjaInfo": {
+      "description": "Instructions on how to pin the extension with ninja theme",
+      "message": "للوصول السريع كالبرق، ثبّت الإضافة كختم النينجا على شريط أدواتك. انقر على أيقونة قطعة اللغز (أسرار المتصفح) في أعلى يمين النافذة، ابحث عن 'الشريط الجانبي لنينجا الذكاء الاصطناعي'، واضغط على أيقونة الدبوس (الشوريكين) لتثبيته في مكانه."
+   },
+    "watchTutorialNinja": {
+      "description": "Link text for the video tutorial with ninja theme",
+      "message": "شاهد تعاليم المصوّرة (فيديو)"
+   },
+
+   "howToUseNinjaTitle": {
+      "description": "How to Use section title with ninja theme",
+      "message": "تعاليم استخدام فنون الذكاء الاصطناعي"
+   },
+   "howToUseNinjaInfo": {
+      "description": "Instructions on how to use the extension with ninja theme",
+      "message": "انقر على أيقونة النينجا في شريط أدوات المتصفح لاستدعاء الشريط الجانبي. اختر حليفك من الذكاء الاصطناعي (الساموراي ChatGPT، الكشاف Deepseek، الحكيم Claude، إلخ) من مخطوطة الاختيار في الأعلى. تفاعل معهم مباشرة داخل الشريط الجانبي لإنجاز مهامك. **ملاحظة:** تأكد من تسجيل دخولك إلى معاقلهم (حساباتهم) في تبويبات عادية أولاً."
+   },
+   "subscriptionInfoNinja": {
+      "description": "Information about subscriptions working in the sidebar with ninja theme",
+      "message": "إذا كنت قد أبرمت عهوداً (اشتراكات مميزة) مع أي من خدمات الذكاء الاصطناعي، فسيتم تطبيق قوتها تلقائياً عند استدعائهم من خلال هذا الشريط الجانبي."
+   },
+
+   "troubleshootingNinjaTitle": {
+      "description": "Troubleshooting section title with ninja theme",
+      "message": "كشف أسرار الأعطال (استكشاف المشكلات)"
+   },
+   "troubleshootingNinjaText": {
+      "description": "Troubleshooting introduction text with ninja theme",
+      "message": "إذا واجهت عوائق في طريقك مع الشريط الجانبي، إليك بعض التكتيكات الشائعة للتغلب عليها:"
+   },
+   "troubleshootingLoginNinja": {
+      "description": "Login troubleshooting tip with ninja theme",
+      "message": "تأكد من تسجيل دخولك إلى معاقل ChatGPT، Deepseek، Claude، Gemini، Perplexity، NotebookLM، إلخ، بزيارة مواقعهم الأصلية في تبويب عادي أولاً. غالباً ما يحل هذا لغز عدم التحميل في الشريط الجانبي."
+   },
+
+   "keyboardShortcutNinjaSection": {
+      "description": "Keyboard shortcut section title with ninja theme",
+      "message": "حركة النينجا السريعة (اختصار لوحة المفاتيح)"
+   },
+   "keyboardShortcutNinjaInfo": {
+      "description": "Information about setting up keyboard shortcuts with ninja theme",
+      "message": "لتنفيذ حركة سريعة (اختصار لوحة مفاتيح) لاستدعاء الشريط الجانبي، اذهب إلى عنوان الويب <code>chrome://extensions/shortcuts</code>، وابحث عن 'الشريط الجانبي لنينجا الذكاء الاصطناعي' وحدد مجموعة المفاتيح التي تفضلها لتنفيذ الحركة."
+   },
+
+   "donationsNinjaTitle": {
+      "description": "Donations title with ninja theme",
+      "message": "دعم الدوجو (التبرعات)"
+   },
+   "donationsNinjaText": {
+      "description": "Donations text with ninja theme",
+      "message": "كل دعم يساهم في صقل مهارات النينجا وتحسين الدوجو (الإضافة). يتم معالجة كل التبرعات بأمان. مقدرون لدعمكم."
+   },
+   "donateWithPaypalNinja": {
+      "description": "PayPal donation label with ninja theme",
+      "message": "ادعم عبر بوابة الباي بال:"
+   },
+   "donateWithBtcNinja": {
+      "description": "Bitcoin donation label with ninja theme",
+      "message": "أرسل الكنز الرقمي (BTC):"
+   },
+
+   "disclaimerNinjaTitle": {
+      "description": "Disclaimer section title with ninja theme",
+      "message": "إخلاء مسؤولية المحارب"
+   },
+   "disclaimerNinjaText": {
+      "description": "Disclaimer text with ninja theme",
+      "message": "الشريط الجانبي لنينجا الذكاء الاصطناعي هو أداة مستقلة صنعها محاربون من طرف ثالث. لا يرتبط هذا المشروع، ولا تعتمده، ولا يتصل بأي شكل من الأشكال بأي خدمة ذكاء اصطناعي مذكورة أو أي من حلفائهم."
+   },
+   "disclaimerNinjaText2": {
+      "description": "Disclaimer text 2 with ninja theme",
+      "message": "تم تصميم هذه الإضافة لتكون طريقاً سريعا ومريحاً للمستخدمين للوصول إلى خدمات الذكاء الاصطناعي التي يستخدمونها بالفعل من خلال متصفحهم."
+   },
+   "disclaimerNinjaText3": {
+      "description": "Disclaimer text 3 with ninja theme",
+      "message": "جميع أسماء الخدمات والعلامات التجارية المذكورة هنا هي ملك لأصحابها الأصليين."
+   },
+
+   "privacyNinjaTitle": {
+      "description": "Privacy policy title with ninja theme",
+      "message": "سرية النينجا (سياسة الخصوصية)"
+   },
+   "privacyNinjaText": {
+      "description": "Privacy policy text with ninja theme",
+      "message": "نحافظ على خصوصيتك كسر مقدس للنينجا. نحن لا نجمع أي بيانات على الإطلاق. هذه الإضافة تعمل محلياً في متصفحك دون أي جمع للبيانات أو تتبع لتحركاتك الرقمية."
+   },
+
+   "attributionsNinjaTitle": {
+      "description": "Attributions section title with ninja theme",
+      "message": "الإسنادات والشكر للمنظمات السرية"
+   },
+   "iconAttributionNinja": {
+      "description": "Icon attribution label with ninja theme",
+      "message": "أيقونات النينجا من:"
+   },
+   "claudeAttributionNinja": {
+      "description": "Claude attribution text with ninja theme (adapted)",
+      "message": "شكر خاص لكل الدوجو: OpenAI، DeepSeek، Google، Anthropic، والمزيد، على توفيرهم هذه القدرات الرائعة للذكاء الاصطناعي التي نستدعيها."
+   },
+
+   "feedbackNinjaTitle": {
+      "description": "Feedback section title with ninja theme",
+      "message": "مخطوطة الملاحظات (ردود الفعل)"
+   },
+   "feedbackNinjaText": {
+      "description": "Feedback section text with ninja theme",
+      "message": "ملاحظاتك هي السيف الذي نصقل به مهاراتنا. ساعدنا في تحسين الإضافة بمشاركة أفكارك واقتراحاتك وتحدياتك التي واجهتها."
+   },
+   "feedbackFormLinkNinja": {
+      "description": "Feedback form link text with ninja theme",
+      "message": "أرسل ملاحظاتك السرية"
+   }
+}

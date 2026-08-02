@@ -1,0 +1,188 @@
+
+{
+   "aiNinjaName": {
+      "description": "Ninja name of the extension",
+      "message": "AI Ninja Sidebar: ChatGPT, Claude, Gemini & More"
+   },
+   "aiNinjaDescription": {
+      "description": "Ninja description of the extension",
+      "message": "Unleash the power of AI with hidden, swift ninja access! 🥷🔥 Multiple AI tools at your fingertips."
+   },
+   "rateUsNinja": {
+      "description": "Rate us button text with ninja theme",
+      "message": "Rate Training"
+   },
+   "donateNinja": {
+      "description": "Donate button text with ninja theme",
+      "message": "Support Dojo"
+   },
+   "helpNinja": {
+      "description": "Help button text with ninja theme",
+      "message": "Help Scroll"
+   },
+   "openInNewTabNinja": {
+      "description": "Open in new tab tooltip text",
+      "message": "Start New Mission (Open in New Tab)"
+   },
+    "loadingNinja": {
+      "description": "Loading message text with ninja theme",
+      "message": "Summoning ally..."
+   },
+   "loadingErrorNinja": {
+      "description": "Loading error message with ninja theme",
+      "message": "Failed to summon ally. Hidden obstacle?"
+   },
+   "loadingTimeoutNinja": {
+      "description": "Loading timeout message with ninja theme",
+      "message": "Summoning took too long. Ally might be on another mission."
+   },
+    "serviceNotFoundNinja": {
+      "description": "Service not found error message with ninja theme",
+      "message": "This ally is not in my scrolls. Please reload the extension."
+   },
+   "refreshNinja": {
+      "description": "Refresh frame button tooltip",
+      "message": "Re-summon Ally (Refresh)"
+   },
+   "summarizePageNinja": {
+      "description": "Summarize page button tooltip",
+      "message": "Scout & Summarize Current Page"
+   },
+   "promptLibraryNinja": {
+      "description": "Prompt library button tooltip",
+      "message": "Ninja Spellbook (Quick Prompts)"
+   },
+   "copiedToClipboardNinja": {
+      "description": "Toast message when prompt is copied",
+      "message": "Spell copied to clipboard successfully! ⚡"
+   },
+   "loginAlertNinja": {
+      "description": "Button text to login in normal tab",
+      "message": "Open Ally Stronghold to Login 🔑"
+   },
+   "retryNinja": {
+      "description": "Retry loading button",
+      "message": "Re-summon Ally 🔄"
+   },
+
+   "helpNinjaTitle": {
+      "description": "Help page title with ninja theme",
+      "message": "Scroll of Sidebar Secrets"
+   },
+   "pinExtensionNinjaTitle": {
+      "description": "Pin extension section title with ninja theme",
+      "message": "Pin the Ninja Seal!"
+   },
+   "pinExtensionNinjaInfo": {
+      "description": "Instructions on how to pin the extension with ninja theme",
+      "message": "For lightning-fast access, pin the extension as a Ninja Seal to your browser toolbar. Click the puzzle piece icon (Browser Secrets) at the top right, find 'AI Ninja Sidebar', and click the pin icon (Shuriken) to secure it."
+   },
+    "watchTutorialNinja": {
+      "description": "Link text for the video tutorial with ninja theme",
+      "message": "Watch Training Video"
+   },
+
+   "howToUseNinjaTitle": {
+      "description": "How to Use section title with ninja theme",
+      "message": "Teachings of AI Arts"
+   },
+   "howToUseNinjaInfo": {
+      "description": "Instructions on how to use the extension with ninja theme",
+      "message": "Click the Ninja icon in your toolbar to summon the sidebar. Choose your AI ally (ChatGPT Samurai, Deepseek Scout, Claude Sage, etc.) from the selection scroll at the top. Interact with them directly within the sidebar to complete your missions. **Note:** Make sure you are logged into their strongholds (accounts) in regular tabs first."
+   },
+   "subscriptionInfoNinja": {
+      "description": "Information about subscriptions working in the sidebar with ninja theme",
+      "message": "If you have forged pacts (premium subscriptions) with any of the AI services, their power will be applied automatically when summoned through this sidebar."
+   },
+
+   "troubleshootingNinjaTitle": {
+      "description": "Troubleshooting section title with ninja theme",
+      "message": "Unveiling Glitch Secrets (Troubleshooting)"
+   },
+   "troubleshootingNinjaText": {
+      "description": "Troubleshooting introduction text with ninja theme",
+      "message": "If you encounter obstacles on your path with the sidebar, here are some common tactics to overcome them."
+   },
+   "troubleshootingLoginNinja": {
+      "description": "Login troubleshooting tip with ninja theme",
+      "message": "Ensure you are logged into your ChatGPT, Deepseek, Claude, Gemini, Perplexity, NotebookLM, etc., accounts by visiting their original websites in a regular tab first. This often solves the mystery of them not loading in the sidebar."
+   },
+
+   "keyboardShortcutNinjaSection": {
+      "description": "Keyboard shortcut section title with ninja theme",
+      "message": "Swift Ninja Movement (Keyboard Shortcut)"
+   },
+   "keyboardShortcutNinjaInfo": {
+      "description": "Information about setting up keyboard shortcuts with ninja theme",
+      "message": "To execute a swift movement (keyboard shortcut) to summon the sidebar, navigate to the URL <code>chrome://extensions/shortcuts</code>, find 'AI Ninja Sidebar', and assign your preferred key combination."
+   },
+
+   "donationsNinjaTitle": {
+      "description": "Donations title with ninja theme",
+      "message": "Support the Dojo (Donations)"
+   },
+   "donationsNinjaText": {
+      "description": "Donations text with ninja theme",
+      "message": "Every support helps sharpen our Ninja skills and improve the Dojo (the extension). All donations are processed securely. Your support is appreciated."
+   },
+   "donateWithPaypalNinja": {
+      "description": "PayPal donation label with ninja theme",
+      "message": "Support via PayPal portal:"
+   },
+   "donateWithBtcNinja": {
+      "description": "Bitcoin donation label with ninja theme",
+      "message": "Send Digital Treasure (BTC):"
+   },
+
+   "disclaimerNinjaTitle": {
+      "description": "Disclaimer section title with ninja theme",
+      "message": "Warrior's Disclaimer"
+   },
+   "disclaimerNinjaText": {
+      "description": "Disclaimer text with ninja theme",
+      "message": "AI Ninja Sidebar is an independent tool forged by third-party warriors. This project is not affiliated with, endorsed by, or connected in any way to any AI service mentioned or any of their allies."
+   },
+   "disclaimerNinjaText2": {
+      "description": "Disclaimer text 2 with ninja theme",
+      "message": "This extension is designed to be a convenient shortcut for users to access the AI services they already use through their browser."
+   },
+   "disclaimerNinjaText3": {
+      "description": "Disclaimer text 3 with ninja theme",
+      "message": "All service names and trademarks mentioned herein are the property of their respective owners."
+   },
+
+   "privacyNinjaTitle": {
+      "description": "Privacy policy title with ninja theme",
+      "message": "Ninja's Secrecy (Privacy Policy)"
+   },
+   "privacyNinjaText": {
+      "description": "Privacy policy text with ninja theme",
+      "message": "We guard your privacy as a sacred Ninja secret. We collect absolutely no data. This extension operates locally within your browser without any data collection or tracking of your digital movements."
+   },
+
+   "attributionsNinjaTitle": {
+      "description": "Attributions section title with ninja theme",
+      "message": "Attributions and Thanks to Secret Organizations"
+   },
+   "iconAttributionNinja": {
+      "description": "Icon attribution label with ninja theme",
+      "message": "Ninja Icons by:"
+   },
+   "claudeAttributionNinja": {
+      "description": "Claude attribution text with ninja theme (adapted)",
+      "message": "Special thanks to all the Dojos: OpenAI, DeepSeek, Google, Anthropic, and more, for providing these incredible AI capabilities we summon."
+   },
+
+   "feedbackNinjaTitle": {
+      "description": "Feedback section title with ninja theme",
+      "message": "Scroll of Observations (Feedback)"
+   },
+   "feedbackNinjaText": {
+      "description": "Feedback section text with ninja theme",
+      "message": "Your observations are the sword we use to hone our skills. Help us improve the extension by sharing your thoughts, suggestions, and challenges faced."
+   },
+   "feedbackFormLinkNinja": {
+      "description": "Feedback form link text with ninja theme",
+      "message": "Send Secret Observations"
+   }
+}

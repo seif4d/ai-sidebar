@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مخطوطة الوداع - AI NINJA 🥷</title>
+  <!-- Google Fonts: Cairo & Outfit -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ninja-bg: #0A0A0E;
+      --ninja-card-bg: rgba(22, 22, 32, 0.75);
+      --ninja-primary: #FF2E00;
+      --ninja-primary-glow: rgba(255, 46, 0, 0.5);
+      --ninja-secondary: #FF6A00;
+      --ninja-accent-gold: #FFC700;
+      --ninja-accent-teal: #00F2FE;
+      --ninja-accent-purple: #C084FC;
+      --ninja-text: #F0F2F8;
+      --ninja-text-dim: #9499AD;
+      --ninja-border: rgba(255, 255, 255, 0.08);
+      --ninja-border-glow: rgba(255, 46, 0, 0.35);
+      --ninja-radius: 16px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', 'Outfit', sans-serif;
+      background-color: var(--ninja-bg);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(255, 46, 0, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(0, 242, 254, 0.08) 0px, transparent 50%),
+        radial-gradient(at 50% 100%, rgba(255, 199, 0, 0.06) 0px, transparent 50%);
+      background-attachment: fixed;
+      color: var(--ninja-text);
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      direction: rtl;
+    }
+
+    .farewell-container {
+      max-width: 700px;
+      width: 100%;
+      background: rgba(14, 14, 22, 0.85);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--ninja-border);
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .farewell-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--ninja-primary), var(--ninja-secondary), transparent);
+    }
+
+    .hero-logo {
+      width: 72px;
+      height: 72px;
+      filter: drop-shadow(0 0 16px var(--ninja-primary-glow)) grayscale(0.3);
+      animation: pulseFarewell 3s ease-in-out infinite;
+      margin-bottom: 12px;
+    }
+
+    @keyframes pulseFarewell {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+
+    .farewell-title {
+      font-size: 26px;
+      font-weight: 900;
+      color: #FFF;
+      margin-bottom: 8px;
+    }
+
+    .farewell-subtitle {
+      font-size: 14px;
+      color: var(--ninja-text-dim);
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .reasons-box {
+      background: var(--ninja-card-bg);
+      border: 1px solid var(--ninja-border);
+      border-radius: var(--ninja-radius);
+      padding: 24px;
+      text-align: right;
+      margin-bottom: 30px;
+    }
+
+    .box-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ninja-accent-gold);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .reasons-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .reason-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--ninja-border);
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .reason-option:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--ninja-primary);
+    }
+
+    .reason-option input {
+      accent-color: var(--ninja-primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .reason-text {
+      font-size: 13px;
+      color: var(--ninja-text);
+      cursor: pointer;
+    }
+
+    .feedback-textarea {
+      width: 100%;
+      height: 80px;
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid var(--ninja-border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      color: #FFF;
+      font-family: 'Cairo', sans-serif;
+      font-size: 12px;
+      outline: none;
+      resize: none;
+      margin-top: 14px;
+      transition: border-color 0.25s ease;
+    }
+
+    .feedback-textarea:focus {
+      border-color: var(--ninja-accent-teal);
+    }
+
+    .action-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .ninja-btn {
+      padding: 10px 24px;
+      border-radius: 10px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: none;
+      outline: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--ninja-primary), var(--ninja-secondary));
+      color: #FFF;
+      box-shadow: 0 4px 16px var(--ninja-primary-glow);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px var(--ninja-primary-glow);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ninja-text);
+      border: 1px solid var(--ninja-border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .thank-you-msg {
+      display: none;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ninja-accent-teal);
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="farewell-container">
+    
+    <img src="icons/ninja-icon128.png" alt="AI Ninja" class="hero-logo">
+    
+    <h1 class="farewell-title">نأسف لرؤيتك ترحل من معقل النينجا 🥷💔</h1>
+    <p class="farewell-subtitle">نتمنى أن تكون قد استمتعت بتجربتك مع AI Ninja Sidebar. رأيك يهمنا جداً لتطوير وتحديث الدوجو!</p>
+
+    <div class="reasons-box">
+      <div class="box-title">💬 ما السبب الرئيسي الذي جعلك تزيل الإضافة؟</div>
+      
+      <div class="reasons-list">
+        <label class="reason-option">
+          <input type="radio" name="reason" value="not_needed">
+          <span class="reason-text">لم أعد بحاجة إليها حالياً</span>
+        </label>
+        
+        <label class="reason-option">
+          <input type="radio" name="reason" value="loading_issues">
+          <span class="reason-text">واجهت صعوبة أو بطء في تحميل المواقع</span>
+        </label>
+        
+        <label class="reason-option">
+          <input type="radio" name="reason" value="missing_features">
+          <span class="reason-text">تنقصها ميزات كنت أتوقع وجودها</span>
+        </label>
+
+        <label class="reason-option">
+          <input type="radio" name="reason" value="other">
+          <span class="reason-text">سبب آخر</span>
+        </label>
+      </div>
+
+      <textarea id="feedbackText" class="feedback-textarea" placeholder="أخبرنا باقتراحاتك لتطوير الإضافة مستقبلاً (اختياري)..."></textarea>
+    </div>
+
+    <div class="action-buttons">
+      <button id="sendFeedbackBtn" class="ninja-btn btn-primary">إرسال الملاحظات 💌</button>
+      <button onclick="window.close()" class="ninja-btn btn-secondary">إغلاق ✖️</button>
+    </div>
+
+    <div id="thankYouMsg" class="thank-you-msg">
+      شرفتنا بزيارتك! تم استلام ملاحظاتك بنجاح. نأمل أن نراك مجدداً محارباً في الدوجو! ⚡
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById('sendFeedbackBtn').addEventListener('click', () => {
+      const btn = document.getElementById('sendFeedbackBtn');
+      const thankYou = document.getElementById('thankYouMsg');
+      
+      btn.style.display = 'none';
+      thankYou.style.display = 'block';
+
+      setTimeout(() => {
+        window.close();
+      }, 3500);
+    });
+  </script>
+</body>
+</html>
