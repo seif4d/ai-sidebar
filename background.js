@@ -71,11 +71,8 @@ chrome.runtime.onInstalled.addListener((details) => {
     // if (details.reason === 'update') { ... }
 });
 
-// Removed external Google Form link. 
-// Note: Chrome setUninstallURL requires an external http/https web link (e.g. https://yourdomain.com/goodbye.html).
-// If you host goodbye.html on a website, set the URL here:
-// chrome.runtime.setUninstallURL('https://yourdomain.com/goodbye.html');
-chrome.runtime.setUninstallURL('');
+// Set custom Cyber-Ninja goodbye page hosted on GitHub Pages upon uninstall
+chrome.runtime.setUninstallURL('https://seif4d.github.io/ai-sidebar/goodbye.html');
 
 // Apply rules when the browser starts
 // This ensures rules are active even after browser restart
