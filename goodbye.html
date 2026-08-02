@@ -264,7 +264,7 @@
 
     <div class="action-buttons">
       <button id="sendFeedbackBtn" class="ninja-btn btn-primary">إرسال الملاحظات 💌</button>
-      <button onclick="window.close()" class="ninja-btn btn-secondary">إغلاق ✖️</button>
+      <button id="closeGoodbyeBtn" class="ninja-btn btn-secondary">إغلاق ✖️</button>
     </div>
 
     <div id="thankYouMsg" class="thank-you-msg">
@@ -274,16 +274,20 @@
   </div>
 
   <script>
-    document.getElementById('sendFeedbackBtn').addEventListener('click', () => {
+    document.getElementById('sendFeedbackBtn')?.addEventListener('click', () => {
       const btn = document.getElementById('sendFeedbackBtn');
       const thankYou = document.getElementById('thankYouMsg');
       
-      btn.style.display = 'none';
-      thankYou.style.display = 'block';
+      if (btn) btn.style.display = 'none';
+      if (thankYou) thankYou.style.display = 'block';
 
       setTimeout(() => {
         window.close();
       }, 3500);
+    });
+
+    document.getElementById('closeGoodbyeBtn')?.addEventListener('click', () => {
+      window.close();
     });
   </script>
 </body>

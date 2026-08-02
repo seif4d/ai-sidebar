@@ -400,11 +400,16 @@
         🔒 الإضافة مجانية، خالية من الإعلانات، ومصممة لخدمتك بأعلى كفاءة.
       </div>
       <div class="action-buttons">
-        <button onclick="window.close()" class="ninja-btn btn-primary">انطلق لاستخدام النينجا 🚀</button>
+        <button id="closeHelpBtn" class="ninja-btn btn-primary">انطلق لاستخدام النينجا 🚀</button>
       </div>
     </div>
 
   </div>
 
+  <script>
+    document.getElementById('closeHelpBtn')?.addEventListener('click', () => {
+      window.close();
+    });
+  </script>
 </body>
 </html>
