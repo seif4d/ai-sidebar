@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="icons/ninja-icon128.png" alt="AI Ninja Logo" width="120" height="120">
+  <img src="extension/icons/ninja-icon128.png" alt="AI Ninja Logo" width="120" height="120">
 
   # 🥷 AI NINJA SIDEBAR v2.0
   ### *The Ultimate Cyber-Ninja AI Companion for Chrome*
