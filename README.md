@@ -81,7 +81,7 @@ Never type out repetitive prompts again! The built-in **Prompt Vault** features:
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** in the top right corner.
 4. Click **Load unpacked** (تحميل أداة غير محزمة).
-5. Select the `ai-sidebar` project folder.
+5. Select the `extension` subfolder inside the project.
 6. Click the extension puzzle icon 🧩 and pin **AI Ninja Sidebar** 📌!
 
 ---

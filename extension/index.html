@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="aiNinjaName">الشريط الجانبي لنينجا الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts: Cairo & Outfit -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="ninja-theme">
+
+  <!-- Main Glassmorphic Header -->
+  <header class="ninja-header">
+    <div class="header-top">
+      <div class="brand-container">
+        <div class="logo-wrapper">
+          <img src="icons/ninja-icon32.png" alt="AI Ninja" class="header-logo">
+          <span class="online-dot" title="الحليف متصل"></span>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">AI NINJA</span>
+          <span class="brand-tag">v2.0 🥷</span>
+        </div>
+      </div>
+
+      <!-- Quick Action Toolbar -->
+      <div class="quick-toolbar">
+        <!-- Button 1: Favorites Bar Toggle -->
+        <button id="favoriteModelsBtn" class="ninja-icon-btn glow-gold" title="شريط النماذج المفضلة والسريعة (⭐)">
+          <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+        </button>
+
+        <!-- Button 2: User Personal Prompt Vault -->
+        <button id="togglePromptLibBtn" class="ninja-icon-btn glow-purple" title="حافظة ومكتبة أوامرك الشخصية (📜)">
+          <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+        </button>
+
+        <!-- Button 3: Refresh -->
+        <button id="refreshFrameBtn" class="ninja-icon-btn glow-orange" title="إعادة استدعاء الحليف (🔄)">
+          <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+        </button>
+
+        <!-- Button 4: Open in New Tab -->
+        <button id="openInNewTabButton" class="ninja-icon-btn glow-red" title="فتح في تبويب جديد (↗️)">
+          <img src="icons/shuriken-arrow.svg" alt="↗️" class="icon-img">
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick Favorite Models Dock -->
+    <div id="favoritesBar" class="favorites-bar closed">
+      <button class="fav-pill active" data-value="https://chatgpt.com/">⚡ ChatGPT</button>
+      <button class="fav-pill" data-value="https://chat.deepseek.com/">🔍 DeepSeek</button>
+      <button class="fav-pill" data-value="https://claude.ai/">🧠 Claude</button>
+      <button class="fav-pill" data-value="https://gemini.google.com/">♊ Gemini</button>
+    </div>
+
+    <!-- AI Custom Ninja Dropdown Selector -->
+    <div class="selector-wrapper">
+      <select id="aiServiceSelector" class="hidden-select" tabIndex="-1">
+        <option value="https://chatgpt.com/" selected>ChatGPT ⚡ (الساموراي)</option>
+        <option value="https://chat.deepseek.com/">DeepSeek 🔍 (الكشاف)</option>
+        <option value="https://claude.ai/">Claude 🧠 (الحكيم)</option>
+        <option value="https://gemini.google.com/">Gemini ♊ (توأم القوة)</option>
+        <option value="https://www.perplexity.ai/">Perplexity 🔮 (اللغز)</option>
+        <option value="https://notebooklm.google.com/">NotebookLM 📚 (المخطوطة)</option>
+        <option value="https://chat.qwen.ai/">Qwen 👑 (الملك)</option>
+        <option value="https://grok.com/">Grok 🤖 (ماسك)</option>
+        <option value="https://aistudio.google.com/prompts/new_chat">AI Studio 🔥 (الحراق)</option>
+      </select>
+
+      <div class="ninja-custom-select" id="customModelSelect">
+        <div id="customSelectTrigger" class="ninja-custom-trigger" role="button" tabIndex="0">
+          <div class="trigger-left">
+            <span id="triggerIcon" class="trigger-icon">⚡</span>
+            <div class="trigger-text-wrapper">
+              <span id="triggerModelName" class="trigger-model-name">ChatGPT</span>
+              <span id="triggerNinjaTitle" class="trigger-ninja-title">الساموراي</span>
+            </div>
+          </div>
+          <div class="trigger-arrow">
+            <svg class="chevron-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </div>
+        </div>
+
+        <div id="customSelectMenu" class="ninja-custom-menu closed" role="listbox">
+          <div class="menu-item active" data-value="https://chatgpt.com/" data-icon="⚡" data-name="ChatGPT" data-title="الساموراي">
+            <div class="item-left">
+              <span class="item-icon">⚡</span>
+              <span class="item-name">ChatGPT</span>
+            </div>
+            <span class="item-badge badge-red">الساموراي</span>
+          </div>
+
+          <div class="menu-item" data-value="https://chat.deepseek.com/" data-icon="🔍" data-name="DeepSeek" data-title="الكشاف">
+            <div class="item-left">
+              <span class="item-icon">🔍</span>
+              <span class="item-name">DeepSeek</span>
+            </div>
+            <span class="item-badge badge-blue">الكشاف</span>
+          </div>
+
+          <div class="menu-item" data-value="https://claude.ai/" data-icon="🧠" data-name="Claude" data-title="الحكيم">
+            <div class="item-left">
+              <span class="item-icon">🧠</span>
+              <span class="item-name">Claude</span>
+            </div>
+            <span class="item-badge badge-amber">الحكيم</span>
+          </div>
+
+          <div class="menu-item" data-value="https://gemini.google.com/" data-icon="♊" data-name="Gemini" data-title="توأم القوة">
+            <div class="item-left">
+              <span class="item-icon">♊</span>
+              <span class="item-name">Gemini</span>
+            </div>
+            <span class="item-badge badge-purple">توأم القوة</span>
+          </div>
+
+          <div class="menu-item" data-value="https://www.perplexity.ai/" data-icon="🔮" data-name="Perplexity" data-title="اللغز">
+            <div class="item-left">
+              <span class="item-icon">🔮</span>
+              <span class="item-name">Perplexity</span>
+            </div>
+            <span class="item-badge badge-teal">اللغز</span>
+          </div>
+
+          <div class="menu-item" data-value="https://notebooklm.google.com/" data-icon="📚" data-name="NotebookLM" data-title="المخطوطة">
+            <div class="item-left">
+              <span class="item-icon">📚</span>
+              <span class="item-name">NotebookLM</span>
+            </div>
+            <span class="item-badge badge-green">المخطوطة</span>
+          </div>
+
+          <div class="menu-item" data-value="https://chat.qwen.ai/" data-icon="👑" data-name="Qwen" data-title="الملك">
+            <div class="item-left">
+              <span class="item-icon">👑</span>
+              <span class="item-name">Qwen</span>
+            </div>
+            <span class="item-badge badge-gold">الملك</span>
+          </div>
+
+          <div class="menu-item" data-value="https://grok.com/" data-icon="🤖" data-name="Grok" data-title="ماسك">
+            <div class="item-left">
+              <span class="item-icon">🤖</span>
+              <span class="item-name">Grok</span>
+            </div>
+            <span class="item-badge badge-pink">ماسك</span>
+          </div>
+
+          <div class="menu-item" data-value="https://aistudio.google.com/prompts/new_chat" data-icon="🔥" data-name="AI Studio" data-title="الحراق">
+            <div class="item-left">
+              <span class="item-icon">🔥</span>
+              <span class="item-name">AI Studio</span>
+            </div>
+            <span class="item-badge badge-orange">الحراق</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main iFrame Area -->
+  <main class="frame-container">
+    <iframe id="aiServiceFrame" src="about:blank" title="AI Service Frame" allow="clipboard-read; clipboard-write"></iframe>
+    
+    <!-- Loading Overlay -->
+    <div id="loadingIndicator" class="loading-overlay">
+      <div class="shuriken-spinner"></div>
+      <div class="loading-text" data-i18n="loadingNinja">جارٍ استدعاء الحليف...</div>
+    </div>
+
+    <!-- Fallback Screen on Error -->
+    <div id="fallbackScreen" class="fallback-screen hidden">
+      <div class="fallback-card">
+        <div class="fallback-icon">🥷⚠️</div>
+        <h3 class="fallback-title">تعثر استدعاء الحليف!</h3>
+        <p class="fallback-desc">قد يتطلب الحليف تسجيل الدخول في معقله الأملس بتبويب عادي أولاً أو فتح جدار الحماية.</p>
+        <div class="fallback-actions">
+          <button id="openLoginTabBtn" class="ninja-btn btn-primary" data-i18n="loginAlertNinja">افتح معقل الحليف لتسجيل الدخول 🔑</button>
+          <button id="retryFrameBtn" class="ninja-btn btn-secondary" data-i18n="retryNinja">إعادة الاستدعاء 🔄</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- User Personal Prompt Vault Drawer (حافظة أوامرك الشخصية) -->
+  <div id="promptLibraryDrawer" class="prompt-drawer closed">
+    <div class="drawer-header">
+      <div class="drawer-title-row">
+        <span class="drawer-title">📜 حافظة تعاويذ النينجا</span>
+        <button id="addPromptBtn" class="add-prompt-btn" title="إضافة تعويذة جديدة">+ تعويذة جديد</button>
+      </div>
+      <div class="drawer-search-row">
+        <input type="text" id="promptSearchInput" class="prompt-search-input" placeholder="🔍 ابحث في أوامرك..." />
+        <button id="closePromptDrawerBtn" class="close-drawer-btn">&times;</button>
+      </div>
+    </div>
+
+    <!-- Form Container to Add/Edit Prompt -->
+    <div id="addPromptForm" class="add-prompt-form closed">
+      <div class="form-title" id="formTitle">✨ إضافة تعويذة جديدة</div>
+      <input type="text" id="newPromptTitleInput" class="ninja-input" placeholder="عنوان التعويذة (مثال: تلخيص كود)" />
+      <textarea id="newPromptTextInput" class="ninja-textarea" placeholder="أدخل نص التعويذة أو الأمر هنا..."></textarea>
+      <div class="form-actions">
+        <button id="savePromptBtn" class="ninja-btn btn-primary">حفظ 💾</button>
+        <button id="cancelPromptBtn" class="ninja-btn btn-secondary">إلغاء ✖️</button>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="userPromptsContainer">
+      <!-- User prompts rendered dynamically via JS -->
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="ninjaToast" class="ninja-toast hidden">
+    <span class="toast-icon">⚡</span>
+    <span id="toastMsg" class="toast-msg">تم النسخ بنجاح!</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="i18n.js"></script>
+  <script src="sidebar.js"></script>
+</body>
+</html>
