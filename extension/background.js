@@ -30,11 +30,22 @@ const applyNinjaEmbeddingRules = () => {
                 { header: 'X-Frame-Options', operation: 'remove' },
                 { header: 'x-frame-options', operation: 'remove' },
                 { header: 'Frame-Options', operation: 'remove' },
-                { header: 'Content-Security-Policy-Report-Only', operation: 'remove' }
+                { header: 'Content-Security-Policy-Report-Only', operation: 'remove' },
+                { header: 'Cross-Origin-Embedder-Policy', operation: 'remove' },
+                { header: 'cross-origin-embedder-policy', operation: 'remove' },
+                { header: 'Cross-Origin-Opener-Policy', operation: 'remove' },
+                { header: 'cross-origin-opener-policy', operation: 'remove' },
+                { header: 'Cross-Origin-Resource-Policy', operation: 'remove' },
+                { header: 'cross-origin-resource-policy', operation: 'remove' }
+            ],
+            requestHeaders: [
+                { header: 'Sec-Fetch-Dest', operation: 'set', value: 'document' },
+                { header: 'Sec-Fetch-Mode', operation: 'set', value: 'navigate' },
+                { header: 'Sec-Fetch-Site', operation: 'set', value: 'none' }
             ]
         },
         condition: {
-            resourceTypes: ['sub_frame', 'main_frame']
+            resourceTypes: ['sub_frame']
         }
     }];
 

@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
         hideLoading();
         showFallback();
       }
-    }, 18000);
+    }, 8000);
   }
 
   function hideLoading() {
