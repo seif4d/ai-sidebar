@@ -37,15 +37,10 @@ const applyNinjaEmbeddingRules = () => {
                 { header: 'cross-origin-opener-policy', operation: 'remove' },
                 { header: 'Cross-Origin-Resource-Policy', operation: 'remove' },
                 { header: 'cross-origin-resource-policy', operation: 'remove' }
-            ],
-            requestHeaders: [
-                { header: 'Sec-Fetch-Dest', operation: 'set', value: 'document' },
-                { header: 'Sec-Fetch-Mode', operation: 'set', value: 'navigate' },
-                { header: 'Sec-Fetch-Site', operation: 'set', value: 'none' }
             ]
         },
         condition: {
-            resourceTypes: ['sub_frame']
+            resourceTypes: ['sub_frame', 'main_frame']
         }
     }];
 
